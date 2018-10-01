@@ -5,6 +5,14 @@ Setup your settings.xml file in the Maven home directory (usually ~/.m2) with th
 <settings xsi:schemaLocation='http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd'
           xmlns='http://maven.apache.org/SETTINGS/1.0.0' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'>
     
+    <servers>
+      <server>
+        <id>bintray-guanaco-io-alerta</id>
+        <username>your-username</username>
+        <password>your-api-key (found in your bintray profile)</password>
+      </server>
+    </servers>
+
     <profiles>
         <profile>
             <repositories>
